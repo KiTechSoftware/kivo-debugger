@@ -1,0 +1,17 @@
+[package]
+name = "kivo-debugger"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.96"
+description = "Read-only Kivo source and resolution debugger"
+license = "Apache-2.0"
+repository = "https://github.com/KiTechSoftware/kivo-debugger"
+readme = "README.md"
+
+[dependencies]
+kivo = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
